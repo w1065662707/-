@@ -1,0 +1,99 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "source_01",
+      "name": "【影视仓】高清4K接口需要配置网盘",
+      "type": 3,
+      "api": "http://124.223.214.31:1026//",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "source_02",
+      "name": "最新源18",
+      "type": 3,
+      "api": "https://rose.tvdog.top",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "source_03",
+      "name": "饭太硬",
+      "type": 3,
+      "api": "http://www.饭太硬.net/tv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "source_04",
+      "name": "自用",
+      "type": 3,
+      "api": "https://clun.top/fun.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "source_05",
+      "name": "私用",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "source_06",
+      "name": "短剧频道",
+      "type": 3,
+      "api": "https://play.iptv365.org/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/api.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "source_07",
+      "name": "天自用",
+      "type": 3,
+      "api": "https://github.allproxy.dpdns.org/https://raw.githubusercontent.com/FanchangWang/tvbox_config/main/fl/2.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "source_08",
+      "name": "直播拾捌",
+      "type": 3,
+      "api": "https://cyuan.netlify.app/tvbox/lives/18+/18+2023.txt",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    },
+    {
+      "key": "source_09",
+      "name": "台湾频道",
+      "type": 3,
+      "api": "https://epg.pw/test_channels_taiwan.m3u",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "ads": []
+}
